@@ -1,0 +1,14 @@
+{
+  "name": "raosay-github-profile",
+  "private": true,
+  "type": "module",
+  "description": "Automated GitHub Profile README & dual-theme Atelier SVG telemetry for @raosay",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "update": "node scripts/update-profile.mjs",
+    "render": "node scripts/render-profile.mjs",
+    "build": "npm run update && npm run render"
+  }
+}
